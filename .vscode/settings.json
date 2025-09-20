@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+    "*.css": "tailwindcss"
+    },
+    "eslint.workingDirectories": [
+        "src/Frontend"
+    ]
+}

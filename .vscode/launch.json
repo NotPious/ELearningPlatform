@@ -1,0 +1,70 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "React App",
+            "type": "node",
+            "request": "launch",
+            "runtimeExecutable": "npm",
+            "runtimeArgs": ["start"],
+            "cwd": "${workspaceFolder}/src/Frontend",
+            "env": {
+                "PORT": "3000"
+            },
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "Authentication API",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build-auth-api",
+            "program": "${workspaceFolder}/src/Services/Authentication.API/bin/Debug/net9.0/Authentication.API.dll",
+            "args": [],
+            "cwd": "${workspaceFolder}/src/Services/Authentication.API",
+            "stopAtEntry": false,
+            "env": {
+                "ASPNETCORE_ENVIRONMENT": "Development",
+                "ASPNETCORE_URLS": "https://localhost:5001"
+            }
+        },
+        {
+            "name": "Learner API",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build-learner-api",
+            "program": "${workspaceFolder}/src/Services/Learner.API/bin/Debug/net9.0/Learner.API.dll",
+            "args": [],
+            "cwd": "${workspaceFolder}/src/Services/Learner.API",
+            "stopAtEntry": false,
+            "env": {
+                "ASPNETCORE_ENVIRONMENT": "Development",
+                "ASPNETCORE_URLS": "https://localhost:5002"
+            }
+        },
+        {
+            "name": "Order API",
+            "type": "coreclr",
+            "request": "launch",
+            "preLaunchTask": "build-order-api",
+            "program": "${workspaceFolder}/src/Services/Order.API/bin/Debug/net9.0/Order.API.dll",
+            "args": [],
+            "cwd": "${workspaceFolder}/src/Services/Order.API",
+            "stopAtEntry": false,
+            "env": {
+                "ASPNETCORE_ENVIRONMENT": "Development",
+                "ASPNETCORE_URLS": "https://localhost:5003"
+            }
+        }
+    ],
+    "compounds": [
+        {
+            "name": "Launch All APIs",
+            "configurations": ["Authentication API", "Learner API", "Order API"]
+        },
+        {
+            "name": "Full Stack Debug",
+            "configurations": ["React App", "Authentication API", "Learner API", "Order API"]
+        }
+    ]
+}
+

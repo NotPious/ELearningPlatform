@@ -1,0 +1,42 @@
+[
+    {
+    "id": "course-1",
+    "title": "Introduction to React",
+    "description": "Learn the fundamentals of React development including components, state, and props.",
+    "price": 99.99,
+    "instructor": "Sarah Johnson",
+    "durationHours": 25,
+    "isActive": true,
+    "createdAt": "2024-01-15T08:00:00Z"
+    },
+    {
+    "id": "course-2", 
+    "title": "Advanced JavaScript",
+    "description": "Master advanced JavaScript concepts including closures, prototypes, and async programming.",
+    "price": 149.99,
+    "instructor": "Mike Chen",
+    "durationHours": 40,
+    "isActive": true,
+    "createdAt": "2024-01-20T10:30:00Z"
+    },
+    {
+    "id": "course-3",
+    "title": ".NET Core Web APIs",
+    "description": "Build robust and scalable web APIs using .NET Core and Entity Framework.",
+    "price": 179.99,
+    "instructor": "David Rodriguez",
+    "durationHours": 35,
+    "isActive": true,
+    "createdAt": "2024-01-25T14:15:00Z"
+    },
+    {
+    "id": "course-4",
+    "title": "Azure Cloud Fundamentals",
+    "description": "Get started with Microsoft Azure cloud services and learn deployment strategies.",
+    "price": 129.99,
+    "instructor": "Lisa Wang",
+    "durationHours": 30,
+    "isActive": true,
+    "createdAt": "2024-02-01T09:45:00Z"
+    }
+]
